@@ -6,7 +6,7 @@ If you have a suggested improvement — better field naming conventions, additio
 
 ## Guidelines
 
-- Keep `SKILL.md` focused on the ACF migration workflow. No scope creep.
+- Keep `acf-migrate.md` focused on the ACF migration workflow. No scope creep.
 - Field naming conventions should be consistent and opinionated — ambiguity is the enemy of a reliable migration.
 - If you're adding support for a new ACF field type, include a code example in the relevant step.
 - PRs that improve the deployment checklist or WP-CLI script structure are welcome.

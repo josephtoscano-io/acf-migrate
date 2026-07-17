@@ -8,22 +8,25 @@
 
 ---
 
-## Option 1 — Clone directly into Claude skills
+## Option 1 — curl the command file
 
 ```bash
-git clone https://github.com/josephtoscano-io/acf-migrate ~/.claude/skills/acf-migrate
+curl -o ~/.claude/commands/acf-migrate.md \
+  https://raw.githubusercontent.com/josephtoscano-io/acf-migrate/master/acf-migrate.md
 ```
 
-Restart your Claude Code session. The skill is available immediately.
+On Windows the target is `C:\Users\<you>\.claude\commands\acf-migrate.md`. Reload Claude Code and run `/acf-migrate`.
 
 ---
 
 ## Option 2 — Manual install
 
 1. Download or clone this repo
-2. Copy the folder to `~/.claude/skills/acf-migrate/`
-3. Confirm `SKILL.md` exists at the root of that folder
-4. Restart Claude Code
+2. Copy `acf-migrate.md` into `~/.claude/commands/`
+   (Windows: `C:\Users\<you>\.claude\commands\`)
+3. Reload Claude Code
+
+Only that one file is needed — the rest of the repo is documentation.
 
 ---
 

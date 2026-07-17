@@ -23,6 +23,8 @@ Read every PHP template in the theme root. Identify:
 
 ## Step 2 — Rewrite Templates
 
+**This is a strict 1:1 swap.** Replace only the hardcoded value with the ACF field call. Never change element order, nesting, tag structure, or surrounding HTML. If the original HTML is `<li><icon><a href="hardcoded">text</a></li>`, the output must be `<li><icon><a href="<?= acf_url ?>">text</a></li>` — identical structure, values from ACF.
+
 For each PHP template, replace hardcoded content with ACF calls:
 
 **Output (echo) a field:**
@@ -225,9 +227,18 @@ echo "==================================\n";
 
 ---
 
+## Starter files
+
+Starters are at `M:/Dropbox/Development/Claude Code/_starters/wp-acf/` — always read them before generating output, never build from scratch.
+
+---
+
 ## Deployment checklist
 
 1. Import `acf-fields.json` via **ACF → Tools → Import**
-2. Run `wp eval-file .../themes/THEME/_populate-content.php --path=...`
+2. Run WP-CLI with the **full absolute path** to the file and `--allow-root` if on a root shell:
+   ```bash
+   wp eval-file /full/path/to/themes/THEME/_populate-content.php --path=/full/path/to/wordpress/ --allow-root
+   ```
 3. Manually fill pages flagged as "enter from live site"
 4. **Delete** `_populate-content.php` from the server

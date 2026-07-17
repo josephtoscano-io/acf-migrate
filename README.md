@@ -32,8 +32,8 @@ See [INSTALL.md](./INSTALL.md) for full setup instructions.
 
 **Quick start:**
 ```bash
-# Clone into your Claude skills directory
-git clone https://github.com/josephtoscano-io/acf-migrate ~/.claude/skills/acf-migrate
+curl -o ~/.claude/commands/acf-migrate.md \
+  https://raw.githubusercontent.com/josephtoscano-io/acf-migrate/master/acf-migrate.md
 ```
 
 Then invoke in Claude Code:
